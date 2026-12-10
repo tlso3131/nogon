@@ -80,7 +80,7 @@ this.state = { revOpen: false, revStars: 5, revName: '', revText: '', revErr: ''
 componentDidMount() { try {
 var box = document.getElementById('pv'); if (!box) return;
 var sc = box.querySelectorAll('.pv-s'), nums = box.querySelectorAll('.pv-num b[data-to]'), bar = box.querySelector('.pv-bar i'), btn = box.querySelector('.pv-re');
-var T = [[0, 2.2], [2.2, 3.9], [3.9, 5.3], [5.3, 6.7], [6.7, 8.1], [8.1, 10.6], [10.6, 12.6], [12.6, 14.6], [14.6, 16.6], [16.6, 20.8], [20.8, 999]], DUR = 23.6, WB = [2.2, 8.1, 10.6, 16.6, 20.8]; raf = 0, t0 = 0, cur = -1, alive = true;
+var T = [[0, 2.2], [2.2, 3.9], [3.9, 5.3], [5.3, 6.7], [6.7, 8.1], [8.1, 10.6], [10.6, 12.6], [12.6, 14.6], [14.6, 16.6], [16.6, 20.8], [20.8, 999]], DUR = 23.6, WB = [2.2, 8.1, 10.6, 16.6, 20.8], raf = 0, t0 = 0, cur = -1, alive = true;
 var wp = box.querySelector('.pv-wipe'), rp = box.querySelector('#pv-rp'), rd = box.querySelector('#pv-rd'), rpts = box.querySelectorAll('.pv-rpt'), rl = 0; try { rl = rp.getTotalLength(); rp.style.strokeDasharray = rl; rp.style.strokeDashoffset = rl; } catch (e) {}
 var lf = box.querySelector('.pv-lf'), lpl = box.querySelector('.pv-pl'), lt = box.querySelector('.pv-lt'), LT = 'Trip Loading...';
 var cw = box.querySelector('.pv-cardwrap'), faces = box.querySelectorAll('.pv-face'), ftm = 0;
